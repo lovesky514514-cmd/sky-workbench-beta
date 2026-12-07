@@ -1,0 +1,98 @@
+[
+  {
+    "seq": 1,
+    "subject": "synthetic-lab",
+    "kind": "RESOURCE_CHANGED",
+    "detail": "1"
+  },
+  {
+    "seq": 2,
+    "subject": "6c8dc523bfb6b18d2062c6861c4125328023b401266cda99963f6c00b0f938d1",
+    "kind": "N01_PREFLIGHT",
+    "detail": "Heat -> solve -> independent readback -> N03 -> delivery"
+  },
+  {
+    "seq": 3,
+    "subject": "bce7c7690083face937665e37c91ae26",
+    "kind": "USER_APPROVED",
+    "detail": "{\"actor\":\"test-operator\",\"budget\":1,\"digest\":\"6c8dc523bfb6b18d2062c6861c4125328023b401266cda99963f6c00b0f938d1\",\"epoch\":1,\"expires\":1796620005}"
+  },
+  {
+    "seq": 4,
+    "subject": "8c919f00dd4fcb8ffaca2bdcb455f746",
+    "kind": "CLAIMED",
+    "detail": "77b108e0812d3c4c473b32163413542d"
+  },
+  {
+    "seq": 5,
+    "subject": "8c919f00dd4fcb8ffaca2bdcb455f746",
+    "kind": "SUBMITTING",
+    "detail": "77b108e0812d3c4c473b32163413542d"
+  },
+  {
+    "seq": 6,
+    "subject": "8c919f00dd4fcb8ffaca2bdcb455f746",
+    "kind": "N02_SYNTHETIC_SUBMIT",
+    "detail": "77b108e0812d3c4c473b32163413542d"
+  },
+  {
+    "seq": 7,
+    "subject": "8c919f00dd4fcb8ffaca2bdcb455f746",
+    "kind": "READBACK",
+    "detail": "77b108e0812d3c4c473b32163413542d"
+  },
+  {
+    "seq": 8,
+    "subject": "8c919f00dd4fcb8ffaca2bdcb455f746",
+    "kind": "COMPLETED",
+    "detail": "77b108e0812d3c4c473b32163413542d"
+  },
+  {
+    "seq": 9,
+    "subject": "8c919f00dd4fcb8ffaca2bdcb455f746",
+    "kind": "MEMORY_RECORDED",
+    "detail": "8c919f00dd4fcb8ffaca2bdcb455f746-EpisodicRun"
+  },
+  {
+    "seq": 10,
+    "subject": "synthetic-lab",
+    "kind": "RESOURCE_CHANGED",
+    "detail": "2"
+  },
+  {
+    "seq": 11,
+    "subject": "620cf3790306bba9b5662a1f82319a2211de6004b10d393b47b13743d64e2373",
+    "kind": "N01_PREFLIGHT",
+    "detail": "Heat -> solve -> independent readback -> N03 -> delivery"
+  },
+  {
+    "seq": 12,
+    "subject": "2fec5ac32a1dacac7dc051542c31ca29",
+    "kind": "USER_APPROVED",
+    "detail": "{\"actor\":\"test-operator\",\"budget\":1,\"digest\":\"620cf3790306bba9b5662a1f82319a2211de6004b10d393b47b13743d64e2373\",\"epoch\":2,\"expires\":1796620005}"
+  },
+  {
+    "seq": 13,
+    "subject": "f7e80c4996f596f0178d9d5a04156a9f",
+    "kind": "CLAIMED",
+    "detail": "5cd874d7350bef4649fd27848cdc5230"
+  },
+  {
+    "seq": 14,
+    "subject": "f7e80c4996f596f0178d9d5a04156a9f",
+    "kind": "SUBMITTING",
+    "detail": "5cd874d7350bef4649fd27848cdc5230"
+  },
+  {
+    "seq": 15,
+    "subject": "f7e80c4996f596f0178d9d5a04156a9f",
+    "kind": "N02_SYNTHETIC_SUBMIT",
+    "detail": "5cd874d7350bef4649fd27848cdc5230"
+  },
+  {
+    "seq": 16,
+    "subject": "f7e80c4996f596f0178d9d5a04156a9f",
+    "kind": "UNKNOWN_COMMIT",
+    "detail": "5cd874d7350bef4649fd27848cdc5230"
+  }
+]

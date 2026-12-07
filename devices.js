@@ -1,0 +1,1 @@
+export const phone = navigator.userAgentData?.mobile === true || /iPhone|iPod|Android.+Mobile/i.test(navigator.userAgent) || (matchMedia("(pointer:coarse)").matches && Math.min(screen.width,screen.height)<600);
