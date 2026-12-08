@@ -8,6 +8,10 @@
 
 基于 Phase 6.1（`8083363`）的公开测试候选版本。网页优先、本地优先、AI 可选。支持科研项目管理、任务草案、数据分析、科研记忆和基础可视化；安装本地组件后，可读取 COMSOL 6.3 MPH 已保存模型与结果。
 
+## 原生桌面 Alpha（仅供测试）
+
+[查看桌面测试版说明](desktop/README.md)。原生 Rust/egui Windows x64 版本已完成一轮实机验收，但尚未接入 COMSOL，不能替代网页配套 Runtime 或 4.0 的科研执行能力。EXE 未签名，不建议用于生产科研任务。
+
 ## 实际运行截图
 
 <p align="center"><img src="screenshots/landing.png" width="92%" alt="5.0 官网入口（Phase 6.1 原始截图）"></p>
@@ -50,7 +54,7 @@
 | COMSOL 6.3 四种历史模型 | READ_ONLY |
 | 合成 Heat 示例 | MOCK |
 | 新求解、参数回写、独立科学审核、COMSOL 6.4 | NOT_RUN |
-| 原生 Rust 桌面版 | 独立研发，不包含在此发行包 |
+| 原生 Rust 桌面版 | [5.0 Alpha 独立测试版](desktop/README.md)，不包含在网页发行包 |
 
 4.0 源码及完整科研执行能力继续保留于主仓库。软件不包含 COMSOL 本体或许可证；与 COMSOL AB 无隶属关系。
 
