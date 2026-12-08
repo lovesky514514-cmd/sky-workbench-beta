@@ -6,9 +6,9 @@
 
 ## 下载
 
-- [Windows x64 EXE](sky-workbench-desktop.exe) — 6.95 MiB，直接运行。
-- [Windows x64 便携 ZIP](SKY-Workbench-Desktop-Windows-x64.zip) — 3.49 MiB，推荐下载，解压后运行 EXE。
-- [完整验收源码 ZIP](SKY-Workbench-Desktop-Alpha-source.zip) — 含 Cargo.lock、测试、截图、日志。
+- [Windows x64 EXE](https://raw.githubusercontent.com/lovesky514514-cmd/sky-workbench-beta/main/desktop/sky-workbench-desktop.exe) — 6.95 MiB，直接运行。
+- [Windows x64 便携 ZIP](https://raw.githubusercontent.com/lovesky514514-cmd/sky-workbench-beta/main/desktop/SKY-Workbench-Desktop-Windows-x64.zip) — 3.49 MiB，推荐下载，解压后运行 EXE。
+- [完整验收源码 ZIP](https://raw.githubusercontent.com/lovesky514514-cmd/sky-workbench-beta/main/desktop/SKY-Workbench-Desktop-Alpha-source.zip) — 含 Cargo.lock、测试、截图、日志。
 - [验收报告](DESKTOP-ACCEPTANCE.md) · [SHA-256](SHA256SUMS.txt) · [许可证](LICENSE)
 
 EXE 未签名，可能触发 Windows 安全提示。请核对下载来源及 SHA-256，不要关闭系统安全保护。现有便携包和源码 ZIP 原样保留以便复验；内置旧 README 的开发状态以本页及本次验收报告为准。
@@ -24,7 +24,7 @@ EXE 未签名，可能触发 Windows 安全提示。请核对下载来源及 SHA
 | 空闲工作集中位数 | 101.53 MiB，未达到 50 MiB 目标 |
 | 实机环境 | Windows 11 x64，150% DPI |
 
-支持基础项目管理、科研草案、解析导热、CSV 分析、OBJ 线框预览、科研记忆和单位转换。无需配置 AI 即可启动。COMSOL 自动检测、MPH 读回、商业求解与真实物理场验证**尚未接入原生桌面版**；100%/125% DPI、物理断网启动、完整记忆恢复与崩溃恢复尚未验收。解析结果不等同于商业求解或独立科学认证。
+支持基础项目管理、科研草案、解析导热、CSV 分析、OBJ 线框预览、科研记忆和单位转换。无需配置 AI 即可启动。**原生桌面版尚未开发 COMSOL 自动检测或适配接口，也未进行 COMSOL 联调**；MPH 读回、商业求解与真实物理场验证均未实现；100%/125% DPI、物理断网启动、完整记忆恢复与崩溃恢复尚未验收。解析结果不等同于商业求解或独立科学认证。
 
 ## 实际运行截图
 

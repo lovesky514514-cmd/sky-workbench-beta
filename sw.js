@@ -1,4 +1,4 @@
-const cacheName = "sky-p04-" + encodeURIComponent(self.registration.scope) + "-7453118962a3abc9";
+const cacheName = "sky-p04-" + encodeURIComponent(self.registration.scope) + "-e9f6a120dbc85274";
 const core = ["./", "index.html", "workbench.html", "style.css","refined.js","motion.js","devices.js","bootstrap.js","local.js","scope.js","landing.js", "app.js", "storage.js", "worker.js", "plate.svg", "icon.png", "pages.js", "modules/sky_web/sky_web.js", "modules/sky_web/sky_web_bg.wasm"];
 self.addEventListener("install", event => event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(core)).then(() => self.skipWaiting())));
 self.addEventListener("activate", event => event.waitUntil((async () => {
@@ -7,6 +7,8 @@ self.addEventListener("activate", event => event.waitUntil((async () => {
 })()));
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET" || !event.request.url.startsWith(self.registration.scope)) return;
+  const relative = event.request.url.slice(self.registration.scope.length);
+  if (relative.startsWith("downloads/") || relative.startsWith("desktop/")) return;
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
     const cached = await cache.match(event.request);
