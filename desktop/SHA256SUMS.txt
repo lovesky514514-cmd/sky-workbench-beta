@@ -1,0 +1,3 @@
+6088ee1cd6bd0cc2e4d4cbba48bcaf96a3216bb738d1165ecb268459420dafdd  SKY-Workbench-Desktop-Alpha-source.zip
+ab3a5d2fe2f5b6093fd6865034ff88cd8737966e94f27a32b5cd87ab3027ab3e  SKY-Workbench-Desktop-Windows-x64.zip
+20ea1a5fd9a292666e1b0f5c2e217caac290ec6e1bb6a00a9011e0564c706d1f  sky-workbench-desktop.exe
